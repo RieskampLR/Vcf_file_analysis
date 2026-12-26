@@ -4,6 +4,9 @@ Lea Rachel Rieskamp
 Project: VCF file based analysis of population differentiation and selection
 Stepwise description and code (BASH)
 
+This script provides a complete workflow for analyzing the population structure and selection in House Sparrows.
+It processes the VCF data, applies filtering, performs FST and selection analyses, and generates plots for interpretation.
+
 Tools and Versions used:
 
 VCFtools (0.1.16)
@@ -405,16 +408,3 @@ ggplot(tajimas_d_chrZ, aes(x = BIN_START, y = TajimaD)) +
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-This script provides a complete workflow for analyzing the population structure and selection in House Sparrows. It processes the VCF data, applies filtering, performs FST and selection analyses, and generates plots for interpretation.
